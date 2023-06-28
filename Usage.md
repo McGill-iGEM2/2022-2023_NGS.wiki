@@ -1,5 +1,4 @@
-# Usage
-## src directory
+# src directory
 To implement the NGS pipeline, several bash scripts can be found in the `src` directory. Each script is numbered to indicate the order in which they should be run. The scripts are as follows:
 ```
 .
@@ -14,7 +13,7 @@ To implement the NGS pipeline, several bash scripts can be found in the `src` di
 ```
 This MD file documents the usage of each script. Details on the pipeline can be found in the [README.md](README.md) file.
 
-## 1-align
+# 1-align
 The `alignment.sh` script is used to align the fastq files to the reference genome. The script takes in the following arguments:
 
 ```
@@ -43,7 +42,7 @@ The script should be run as follows:
 ./alignment.sh -r reference.[fa|fasta|*.gz] -p -n sample1_normal.[fastq|*.gz] sample2_normal.[fastq|*.gz] -t sample1_tumor.[fastq|*.gz] sample2_tumor.[fastq|*.gz]
 ```
 
-## 2-clean
+# 2-clean
 The `clean.sh` script is used to clean the SAM files. The script takes in the following arguments:
 
 ```

@@ -59,7 +59,7 @@ The script should be run as follows:
 ./clean.sh -n aligned_normal.sam -t aligned_tumor.sam
 ```
 
-## 3-variant
+# 3-variant
 The `variant.sh` script is used to call variants. This can be done either in tumour-only mode or in matched (tumour-normal) mode. The script takes in the following arguments:
 
 ```

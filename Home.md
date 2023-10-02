@@ -1,6 +1,7 @@
-Welcome to the NGS wiki!
+# Introduction
+Next-generation sequencing is a high-throughput technology that can perform massive parallel sequencing of multiple DNA fragments. It is an improvement on Sanger sequencing, and is able to capture a broader spectrum of mutations, including copy number variants and structural variants, which previously required additional assays to be identified. NGS is used to perform either whole genome sequencing (WGS) or whole exome sequencing (WES), in which the non-coding regions of the genome are excluded, allowing for the identification of disease-causing variants.
 
-The following pages will document a detailed overview of the NGS pipeline as well as the challenges encountered and how we resolved them.
+Within NGS is the annotation and identification of genetic variants. The following pages will document a detailed overview of the identification process as well as the challenges encountered and how we resolved them.
 
 ## Table of Contents
 1. [Pipeline Overview](1.-Pipeline-Overview.md)
